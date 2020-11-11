@@ -60,17 +60,17 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft]
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JDK]
-"CurrentVersion"="1.13"
+"CurrentVersion"="1.15"
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JDK\1.13]
-"JavaHome"="C:\\Program Files\\Java\\jdk-13.0.2"
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JDK\1.15]
+"JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JRE]
-"CurrentVersion"="1.13"
+"CurrentVersion"="1.15"
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JRE\1.13]
-"RuntimeLib"="C:\\Program Files\\Java\\jdk-13.0.2\\bin\\server\\jvm.dll"
-"JavaHome"="C:\\Program Files\\Java\\jdk-13.0.2"
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JRE\1.15]
+"RuntimeLib"="C:\\Program Files\\Java\\jdk-15.0.1\\bin\\server\\jvm.dll"
+"JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
 ```
 
 4. adjust all the paths and versions according to the downloaded JDK in the previous step.
