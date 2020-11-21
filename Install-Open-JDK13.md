@@ -18,39 +18,9 @@ in case of JDK15 it looks like
 
 `C:\Program Files\Java\jdk-15.0.1`
 
-### 2.2.1 setting the environment variables
+### 2.2.1 edit the registry
 
-1. Click on the search button. Then type "env" (without quotes). 
-
-2. Click on the "Edit system environment variables" shortcut. 
-
-3. Wait for the environment variables window to open.
-
-4. Click on "New…". 
-
-5. Enter "JAVA_HOME" as variable name. Enter the [JAVA_INSTALL_DIR] as variable value. 
-
-In this tutorial, the Java installation directory is C:\Program Files\Java\jdk-xx.y.zz 
-
-6. Click OK.
-
-and now edit the PATH variable 
-
-7. Select the "Path" variable. Click on "Edit…". 
-
-8. Click on New and type "%JAVA_HOME%\bin"
-
-9. Click OK. 
-
-10. Click OK once more to close the environment variables window.
-
-If a Path variable does not exist you need to create it. Use "Path" as variable name and "%JAVA_HOME%\bin" as variable value.
-
-Add the "%JAVA_HOME%\bin" and use the "Move Up" button. 
-
-### 2.2.2 edit the registry
-
-1. open nodepad
+1. open Notepad
 
 2. paste the following code into the editor
 
@@ -65,10 +35,23 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JDK\1.15]
 "JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
 
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\Java Development Kit]
+"CurrentVersion"="1.15"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\Java Development Kit\1.15]
+"JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
+
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JRE]
 "CurrentVersion"="1.15"
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\JRE\1.15]
+"RuntimeLib"="C:\\Program Files\\Java\\jdk-15.0.1\\bin\\server\\jvm.dll"
+"JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\Java Runtime Environment]
+"CurrentVersion"="1.15"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\JavaSoft\Java Runtime Environment\1.15]
 "RuntimeLib"="C:\\Program Files\\Java\\jdk-15.0.1\\bin\\server\\jvm.dll"
 "JavaHome"="C:\\Program Files\\Java\\jdk-15.0.1"
 ```
