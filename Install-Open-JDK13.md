@@ -60,4 +60,16 @@ Windows Registry Editor Version 5.00
 
 5. save the file with a .reg extension and execute it with admin rights. 
 
-now your JDK is ready for action
+now your JDK is ready for action with this max-mxj package.
+
+### 2.2.2 add the paths
+
+If you need the JDK for other tools (like Atom) you need to add the search paths manually:
+
+here [the detailed instructions](https://www.poftut.com/how-to-set-java-jre-and-jdk-home-path-and-environment-variables-on-windows/) (for Java 12)
+
+in case of the above version the 
+
+the `JAVA_HOME` variable would be `C:\Program Files\Java\jdk-15.0.1`
+
+the newly added executable path inside the `Path` variable would be `C:\Program Files\Java\jdk-15.0.1\bin`
