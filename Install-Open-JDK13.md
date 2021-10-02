@@ -2,6 +2,8 @@
 
 go to [http://jdk.java.net/](http://jdk.java.net/) and select the current Ready to use Version. Download the build for your OS and untar the content.
 
+Alternative Download for Java: [https://www.azul.com/downloads](https://www.azul.com/downloads)
+
 # 2. install openJDK
 
 ## 2.1 OSX
