@@ -6,7 +6,7 @@ go to [http://jdk.java.net/](http://jdk.java.net/) and select the current Ready 
 
 # 1.2 official JDK for Windows and OSX
 
-follow these [instructions](ttps://www.oracle.com/java/technologies/downloads/)
+follow these [instructions](https://www.oracle.com/java/technologies/downloads/)
 
 ## 2. Win
 
