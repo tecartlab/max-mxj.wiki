@@ -1,12 +1,12 @@
-# 1. Download openJDK for your machine
+# 1. Download JDK for your machine
 
-# 1.1 Windows
+# 1.1 OpenJDK for Windows
 
 go to [http://jdk.java.net/](http://jdk.java.net/) and select the current Ready to use Version. Download the build for your OS and untar the content.
 
-# 1.2 Windows and OSX
+# 1.2 official JDK for Windows and OSX
 
-If you want to install the official JDK for OSX or Windows follow these [instructions](ttps://www.oracle.com/java/technologies/downloads/)
+follow these [instructions](ttps://www.oracle.com/java/technologies/downloads/)
 
 ## 2. Win
 
